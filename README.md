@@ -1,10 +1,16 @@
-# Projeto Spotify clone SharpCoders
+# Spotify Clone
 
-Este projeto é uma página web responsiva inspirada no design do Spotify, implementada utilizando HTML5 e CSS3. O layout é adaptável a diferentes tamanhos de tela, proporcionando uma experiência de usuário consistente em dispositivos variados.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-Tecnologias Utilizadas:
-HTML5
-CSS3
-Responsividade usando Media Queries
+Página web responsiva inspirada no design do Spotify, desenvolvida com HTML5 e CSS3 para praticar layout, grid e responsividade com Media Queries.
 
-Acesse diretamente ao clicar no link: https://rog214.github.io/Spotify-Clone/
+## Demonstração ao Vivo
+
+**[Acessar Spotify Clone](https://rog214.github.io/Spotify-Clone/)**
+
+## Tecnologias Utilizadas
+
+- HTML5
+- CSS3
+- Responsividade com Media Queries
