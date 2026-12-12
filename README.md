@@ -7,7 +7,7 @@ Página web responsiva inspirada no design do Spotify, desenvolvida com HTML5 e 
 
 ## Demonstração ao Vivo
 
-**[Acessar Spotify Clone](https://rog214.github.io/Spotify-Clone/)**
+**[Acessar Spotify Clone](https://rog214.github.io/spotify-clone/)**
 
 ## Tecnologias Utilizadas
 
